@@ -1,0 +1,1 @@
+{"schemaVersion":1,"algorithm":"ECDSA-P384-SHA384","keyId":"sb-rel-2026-01","signatureBase64":"eVtvXgmUMJ0/PViAIzt5yhYD206PYH3wBH\u002B8gWAQN4gJAb5mPy6n2i22YOV1sNAxkJ\u002BE5OP96dmnpu9ohkQP27UmKuFkdfWWAR1ntlppUayW8jf4r4eEm4mLa6awV3BD"}
