@@ -1,1 +1,1 @@
-{"schemaVersion":1,"algorithm":"ECDSA-P384-SHA384","keyId":"sb-rel-2026-01","signatureBase64":"v8M8rEjByaQw3uDPRJ9hAfQjJOPmsckQ9WEk4N95DRnYL2C2ciqEwvJVOUDbm2AKNoXhODxFQAXi/wh/nH3E2D22CQpX59L/k3p1JjmUjRuCN0KlydjjDCFa3oEl2Qa3"}
+{"schemaVersion":1,"algorithm":"ECDSA-P384-SHA384","keyId":"sb-rel-2026-01","signatureBase64":"K0fORMqGywocUYsKsgYryYhVDjOETTcTuuyfm0haib8D\u002BHFGZD/csORaDhRRcVvIGqhiI2IfyYSRzawJ5nLQZLE9tToCylO1ETqtbgPBcnPeIGE6Q7UMHmav0QGAR6sw"}
